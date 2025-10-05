@@ -13,9 +13,9 @@ public class ProductIO {
     private static final Map<String, Product> products = new HashMap<>();
 
     static {
-        products.put("36", new Product("36", "Macbook Pro 2099", new BigDecimal("36000")));
-        products.put("99", new Product("99", "Chứng chỉ TOEIC rep 1:1", new BigDecimal("990")));
-        products.put("01", new Product("01", "Anh da den", new BigDecimal("1")));
+        products.put("1", new Product("1", "Còn Gì Đẹp Hơn", new BigDecimal("123000")));
+        products.put("2", new Product("2", "Kho Báu", new BigDecimal("111000")));
+        products.put("3", new Product("3", "Có Chắc Yêu Là Đây", new BigDecimal("222000")));
     }
 
     public static Product getProduct(String id) {

@@ -16,34 +16,34 @@
             <th></th>
         </tr>
         <tr>
-            <td>Macbook Pro 2099</td>
-            <td class="price">$36.000</td>
+            <td>Còn Gì Đẹp Hơn</td>
+            <td class="price">123000</td>
             <td>
                 <form action="cart" method="post">
                     <input type="hidden" name="action" value="addToCart">
-                    <input type="hidden" name="productId" value="36">
+                    <input type="hidden" name="productId" value="1">
                     <input type="submit" value="Add To Cart">
                 </form>
             </td>
         </tr>
         <tr>
-            <td>Chứng chỉ TOEIC rep 1:1</td>
-            <td class="price">$990</td>
+            <td>Kho Báu</td>
+            <td class="price">111000</td>
             <td>
                 <form action="cart" method="post">
                     <input type="hidden" name="action" value="addToCart">
-                    <input type="hidden" name="productId" value="99">
+                    <input type="hidden" name="productId" value="2">
                     <input type="submit" value="Add To Cart">
                 </form>
             </td>
         </tr>
         <tr>
-            <td>Anh da den</td>
-            <td class="price">$1</td>
+            <td>Có Chắc Yêu Là Đây</td>
+            <td class="price">222000</td>
             <td>
                 <form action="cart" method="post">
                     <input type="hidden" name="action" value="addToCart">
-                    <input type="hidden" name="productId" value="01">
+                    <input type="hidden" name="productId" value="3">
                     <input type="submit" value="Add To Cart">
                 </form>
             </td>

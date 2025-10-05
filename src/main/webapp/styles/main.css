@@ -1,40 +1,89 @@
-body {
+/* Reset cơ bản */
+* {
+    box-sizing: border-box;
     margin: 0;
     padding: 0;
-    gap: 1rem;
+    font-family: "Segoe UI", Tahoma, Arial, sans-serif;
 }
-.header{
+
+/* Nền tổng thể */
+body {
+    background: linear-gradient(180deg, #f8f9fa 0%, #e9f4ff 100%);
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2rem;
+    min-height: 100vh;
+}
+
+/* Header */
+.header {
     width: 100%;
-    height: 20%;
-    justify-content: center;
-    background-color: beige;
-    padding: 1rem;
-    margin-bottom: 0;
-    margin-top: 0;
-}
-
-.header h1{
+    max-width: 800px;
+    background-color: #fffdf5;
+    border: 2px solid #f0e5c9;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
     text-align: center;
-    color: aquamarine;
-    margin: 0;
 }
 
+.header h1 {
+    color: #1e90ff;
+    font-size: 1.8rem;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+/* Bảng hiển thị sản phẩm */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 800px;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+
+/* Ô tiêu đề */
+th {
+    background-color: #007bff;
+    color: #fff;
+    font-weight: 600;
+    text-align: center;
+    padding: 12px;
+}
+
+/* Ô dữ liệu */
+td {
+    padding: 10px 12px;
+    text-align: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+/* Hover hàng */
+tr:hover {
+    background-color: #f9fbff;
+}
+
+/* Cột giá */
 .price {
     text-align: right;
-}
-table {
-    border: 1px solid black;
-    border-collapse: collapse;
-    width: 50em;
-}
-
-th,td {
-    border: 1px solid black;
-    border-collapse: collapse;
-    width: fit-content;
-    padding: 5px;
-}
-
-th {
+    color: #007bff;
     font-weight: bold;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    table {
+        width: 95%;
+        font-size: 0.9rem;
+    }
+
+    .header h1 {
+        font-size: 1.4rem;
+    }
 }
